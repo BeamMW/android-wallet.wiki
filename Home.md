@@ -1,5 +1,5 @@
 ## Documentation
-Updated documentation is here: https://documentation.beam.mw
+documentation is here: https://beam.mw/docs
 
 ## Support
 Android Beam Wallet is currently in Testnet
