@@ -11,7 +11,7 @@
 git clone https://github.com/BeamMW/android-wallet
 ```
 
-2. Download **all** libwallet-jni libraries from [here](https://github.com/BeamMW/beam/actions/workflows/build.yml)
+2. Download **all** libwallet-jni libraries from [here](https://github.com/BeamMW/beam/actions/workflows/build.yml?query=branch%3Amaster)
 
 3. Create the same folder structure for **both** mainnet and masternet folders
 
@@ -19,5 +19,5 @@ git clone https://github.com/BeamMW/android-wallet
 
 # Build
 
-1. Open ``Android Studio```
+1. Open ```Android Studio```
 2. Build
