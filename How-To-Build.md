@@ -15,7 +15,7 @@ git clone https://github.com/BeamMW/android-wallet
 
 3. Create the same folder structure for **both** mainnet and masternet folders
 
-![image](https://github.com/user-attachments/assets/f560de61-f79f-4145-b737-463bea967a8d)
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/bb2440d0-b5d0-4445-811d-ed1e59f7342d">
 
 # Build
 
